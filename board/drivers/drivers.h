@@ -41,6 +41,9 @@ extern uint32_t rx_buffer_overflow;
 
 extern can_health_t can_health[PANDA_CAN_CNT];
 
+extern bool wake_on_can;
+extern uint32_t wake_on_can_cnt;
+
 extern bool can_silent;
 extern bool can_loopback;
 
